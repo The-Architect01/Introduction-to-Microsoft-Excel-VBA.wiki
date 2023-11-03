@@ -9,7 +9,7 @@ Before we introduce the VBA Editor, we first must enable it.
 
 <br>
 
-![How to enable VBA Editor](../assets/Activate.png)  
+![How to enable VBA Editor](https://raw.githubusercontent.com/wiki/The-Architect01/Introduction-to-Microsoft-Excel-VBA/assets/Activate.png)  
 To enable the VBA Editor follow the following steps:
 
 1) In Excel (or other Microsoft Office program), go to the *Home* menu. This can be done by either opening the program or in a file already open clicking the *File* option.
